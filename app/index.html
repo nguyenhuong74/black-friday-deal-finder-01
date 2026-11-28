@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday deals, checked by hand</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday deals, each with its price read at the store, its usual price, its discount and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">Bargain <span>Beacon</span></a>
+    <p class="tagline">Black Friday &amp; Cyber Monday deals, checked by hand — no invented prices, no inflated hype.</p>
+    <p class="tally" id="tally"></p>
+  </div>
+</header>
+<main>
+  <form class="filters" id="filters" onsubmit="return false">
+    <label>Search <input type="search" id="q" placeholder="Product, store, category…" autocomplete="off"></label>
+    <label>Category <select id="category"></select></label>
+    <label>Store <select id="store"></select></label>
+    <label>Discount <select id="discount"></select></label>
+    <label>Verdict <select id="signal"></select></label>
+    <label>Sort by <select id="sort"></select></label>
+    <button type="button" class="btn ghost" id="clear">Clear</button>
+  </form>
+  <p class="count" id="count"></p>
+  <div id="app"></div>
+</main>
+<footer>
+  <p id="checked-note"></p>
+  <p>How this list was made: every deal on this page was found and checked by the site’s maker in a single session on the morning of 28 November 2026 (+07). Each price was read on the store’s own page or in a deals roundup that names the store, and each card links to the source it was read in. Prices move fast on Black Friday weekend — confirm the price at the store before you pay.</p>
+  <p>Bargain Beacon is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart, Target or Kohl’s, and store names are used only to say where a deal was found.</p>
+</footer>
+</body>
+</html>
